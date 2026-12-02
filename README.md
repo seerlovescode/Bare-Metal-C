@@ -1,1 +1,1 @@
-# Bare-Metal-C
+# Embedded C Bare Metal coding practice. 
