@@ -1,3 +1,5 @@
+// 1. Set or Clear a Specific Bit in a Register
+
 #include <stdio.h>
 
 unsigned char modifyBit(unsigned char reg, int pos, int mode) {
