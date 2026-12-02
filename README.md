@@ -1,4 +1,5 @@
 # Embedded C - Bare Metal Programming 
+## Completing https://www.ewskills.com/embedded-c/ LeetCode style problem sets and challenges. 
 
 1. Bitwise Operations
 2. Bit Field Operation
